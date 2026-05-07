@@ -1,0 +1,42 @@
+const products = [
+    {
+        id: 1,
+        name: "Horimiya Volume 1",
+        price: 4500,
+        qty: 20,
+        isAvailable: true,
+        image: "horimiya.jpg",
+    },
+    {
+        id: 2,
+        name: "One Piece Volume 1",
+        price: 5200,
+        qty: 15,
+        isAvailable: true,
+        image: "onepiece.jpg",
+    },
+    {
+        id: 3,
+        name: "Naruto Volume 1",
+        price: 4300,
+        qty: 18,
+        isAvailable: true,
+        image: "naruto.jpg",
+    },
+    {
+        id: 4,
+        name: "Demon Slayer Volume 1",
+        price: 4700,
+        qty: 12,
+        isAvailable: true,
+        image: "demonslayer.jpg",
+    },
+    {
+        id: 5,
+        name: "Attack on Titan Volume 1",
+        price: 5500,
+        qty: 10,
+        isAvailable: true,
+        image: "attackontitan.jpg",
+    },
+];
